@@ -39,4 +39,6 @@ Windows x64 · 17,9 МиБ · [SHA-256](SHA256SUMS.txt)
 
 CSP Guardian — независимый неофициальный проект, не связанный с CELSYS. Русификатор не изменяет активацию Clip Studio Paint.
 
-[Условия использования](docs/terms.md) · [Конфиденциальность](docs/privacy.md) · [Лицензионные уведомления](docs/third-party.md)
+[Условия использования](docs/terms.md) · [Конфиденциальность](docs/privacy.md)
+
+<sub>[Лицензии сторонних компонентов](docs/third-party.md)</sub>
