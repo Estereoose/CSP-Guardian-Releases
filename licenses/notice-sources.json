@@ -1,0 +1,70 @@
+{
+  "Expat-2.9.0-COPYING.txt": {
+    "git_blob": "c6d184a8aae845ce7bf4d195b214d8244d457f8f",
+    "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87",
+    "source": "https://raw.githubusercontent.com/libexpat/libexpat/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/COPYING"
+  },
+  "HACL-LICENSE.txt": {
+    "git_blob": "9c8f3ea0871e0bfe81da0fa6e7c1d7d156dc380e",
+    "sha256": "c5accbbd8546e94c34aed24afe689a617627d18eed5a6c48277e48db57c23851",
+    "source": "https://raw.githubusercontent.com/hacl-star/hacl-star/8ba599b2f6c9701b3dc961db895b0856a2210f76/LICENSE"
+  },
+  "HACL-generated-LICENSE.txt": {
+    "git_blob": "ffdc21a61431e8c4de5bdd83f63fc91bbf3331c3",
+    "sha256": "998ce04fb8ad9dedb0bc1b44938f8c3dcf1089780fa105ce1c8c30fb5554d78c",
+    "source": "https://raw.githubusercontent.com/hacl-star/hacl-star/8ba599b2f6c9701b3dc961db895b0856a2210f76/dist/LICENSE.txt"
+  },
+  "LibTomMath-LICENSE.txt": {
+    "git_blob": "b23b3c8672b1937923c7f800b5f1d0ddd1c6cc28",
+    "sha256": "2fa64b163659f41965c9815882a8296d3d03ff546b76153e11445f9bdecf955a",
+    "source": "https://raw.githubusercontent.com/python/cpython-source-deps/53c758cbf2cc178b359abc03fdd912c5e66ed74f/libtommath/LICENSE"
+  },
+  "OpenSSL-3.5.9-LICENSE.txt": {
+    "git_blob": "49cc83d2ee29d13453188217f0e4edd70c7f842f",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+    "source": "https://raw.githubusercontent.com/python/cpython-source-deps/9781f5eb703412922b70d69b4f1e10e54e1bd303/LICENSE.txt"
+  },
+  "Python-LICENSE.txt": {
+    "sha256": "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68",
+    "source": "Python 3.15.2 AMD64 verified runtime: runtime/LICENSE.txt"
+  },
+  "Tcl-9.0.4-LICENSE.txt": {
+    "git_blob": "d8049cd9e7ca055f7e584a76f88861a294b30c9c",
+    "sha256": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
+    "source": "https://raw.githubusercontent.com/python/cpython-source-deps/53c758cbf2cc178b359abc03fdd912c5e66ed74f/license.terms"
+  },
+  "Tcl-Tk-runtime-license.terms": {
+    "sha256": "0d1e4405f6273f091732764ed89b57066be63ce64869be6c71ea337dc4f2f9b5",
+    "source": "Python 3.15.2 AMD64 verified runtime: runtime/LICENSES/Tcl-Tk-license.terms"
+  },
+  "Tcl-zlib-LICENSE.txt": {
+    "git_blob": "b7a69d058e616651eae27b3f90c0b7fd36c099b2",
+    "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+    "source": "https://raw.githubusercontent.com/python/cpython-source-deps/53c758cbf2cc178b359abc03fdd912c5e66ed74f/compat/zlib/LICENSE"
+  },
+  "Tk-9.0.4-LICENSE.txt": {
+    "git_blob": "01264352c87ca7e34771bd1ee18bed5201ef139f",
+    "sha256": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198",
+    "source": "https://raw.githubusercontent.com/python/cpython-source-deps/a6a5bee1ef4b526b0d11200c84bc02e85d8ecc83/license.terms"
+  },
+  "XZ-5.8.1.1-COPYING.txt": {
+    "git_blob": "ef3371389d7d45db6593a146fd9e027347f3122c",
+    "sha256": "616a3ad264ce29b8f1cb97e53037b139d406899ca8d1f799651e17bfa09830b8",
+    "source": "https://raw.githubusercontent.com/python/cpython-source-deps/665d407bd6bc941944db2152e4b5dca388ea586e/COPYING"
+  },
+  "liblzma-0BSD.txt": {
+    "git_blob": "4a9be38928b35bb910d58d63aa91eb1963c7784a",
+    "sha256": "54a423f7b2c890a1e4d6541f88f4e5702c0414988ba3f6247f4578d3b8bca5b7",
+    "source": "https://raw.githubusercontent.com/python/cpython-source-deps/665d407bd6bc941944db2152e4b5dca388ea586e/COPYING.0BSD"
+  },
+  "mpdecimal-4.0.0-COPYRIGHT.txt": {
+    "git_blob": "a78c3f6abf749f384a54d1fad0a2800457cfead7",
+    "sha256": "2713324211652ce4a60e6e21e54f9dc3004299e591b0933a352f1a89c5fb53c2",
+    "source": "https://raw.githubusercontent.com/python/cpython-source-deps/48316ec025c1ebe500854c332be0a12c640c7301/COPYRIGHT.txt"
+  },
+  "zlib-ng-2.2.4-LICENSE.txt": {
+    "git_blob": "e866d7ac18620a2229727e3a0512ab688176cbd8",
+    "sha256": "6c9f0d975b41afaa34d22f55bb8986ce69e5cb7ad327cb2b28820cd425edf5ee",
+    "source": "https://raw.githubusercontent.com/python/cpython-source-deps/a502e047655c31db29601def76ad6539acacf43d/LICENSE.md"
+  }
+}
