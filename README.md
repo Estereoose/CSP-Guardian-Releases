@@ -10,6 +10,14 @@ Windows x64 · 17,9 МиБ · [SHA-256](SHA256SUMS.txt)
 
 Поддерживаемая версия: Clip Studio Paint 5.0.0.
 
+### [Скачать CSP Guardian 1.0.1](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.1/CSPGuardian-1.0.1-Diagnostics-r2.exe)
+
+Предварительное обновление · 17,8 МиБ · исправленный поиск CSP и расширенный отчёт о совместимости.
+Если версия 1.0.0 не распознаёт вашу сборку CSP 5.0.0, попробуйте 1.0.1. При повторном отказе сохраните отчёт.
+
+[Описание обновления 1.0.1](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.0.1) · [Все версии](https://github.com/Estereoose/CSP-Guardian-Releases/releases)
+
+
 Поддержка подтверждена на Clip Studio Paint 5.0.0 для Windows. Пользователи других версий могут скачать русификатор, проверить совместимость и [поделиться результатом](docs/feedback.md).
 
 ## Возможности
