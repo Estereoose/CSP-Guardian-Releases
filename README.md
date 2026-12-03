@@ -4,20 +4,15 @@
 
 CSP Guardian переводит интерфейс уже установленной совместимой программы. Русский язык сохраняется после закрытия установщика.
 
-## [Скачать CSP Guardian 1.0.0](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.0/CSPGuardian-1.0.exe)
+## [Скачать CSP Guardian 1.0.2](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.2/CSPGuardian-1.0.2.exe)
 
-Windows x64 · 17,9 МиБ · [SHA-256](SHA256SUMS.txt)
+Рекомендуемая версия (Pre-release) · Windows x64 · 18,0 МиБ · [SHA-256](SHA256SUMS.txt)
 
 Поддерживаемая версия: Clip Studio Paint 5.0.0.
 
-### [Скачать CSP Guardian 1.0.2 (предварительная версия)](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.2/CSPGuardian-1.0.2.exe)
+Совместимость проверяется по ресурсам, фильтрам и штатным базам; неподтверждённая подпись CSP сама по себе больше не препятствует переводу. Поддержка всех сборок не гарантируется. При ошибке сохраните отчёт.
 
-Windows x64 · 18,0 МиБ · [SHA-256](SHA256SUMS.txt)
-
-Если стабильная версия не распознаёт CSP 5.0.0, попробуйте 1.0.2. Совместимость проверяется по ресурсам, фильтрам и штатным базам; неподтверждённая подпись CSP сама по себе больше не препятствует переводу. Поддержка всех сборок не гарантируется. При ошибке сохраните отчёт.
-
-[Описание обновления 1.0.2](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.0.2) · [Все версии](https://github.com/Estereoose/CSP-Guardian-Releases/releases)
-
+[Описание обновления 1.0.2](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.0.2) · [Архив версий 1.0.0 и 1.0.1](https://github.com/Estereoose/CSP-Guardian-Releases/releases)
 
 Поддержка подтверждена на Clip Studio Paint 5.0.0 для Windows. Пользователи других версий могут скачать русификатор, проверить совместимость и [поделиться результатом](docs/feedback.md).
 
