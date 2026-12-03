@@ -4,7 +4,7 @@
 
 CSP Guardian переводит интерфейс уже установленной совместимой программы. Русский язык сохраняется после закрытия установщика.
 
-## [Скачать CSP Guardian 1.0.0](https://raw.githubusercontent.com/Estereoose/CSP-Guardian-Releases/v1.0.0/CSPGuardian-1.0.exe)
+## [Скачать CSP Guardian 1.0.0](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.0/CSPGuardian-1.0.exe)
 
 Windows x64 · 17,9 МиБ · [SHA-256](SHA256SUMS.txt)
 
