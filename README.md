@@ -10,12 +10,13 @@ Windows x64 · 17,9 МиБ · [SHA-256](SHA256SUMS.txt)
 
 Поддерживаемая версия: Clip Studio Paint 5.0.0.
 
-### [Скачать CSP Guardian 1.0.1](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.1/CSPGuardian-1.0.1-Diagnostics-r2.exe)
+### [Скачать CSP Guardian 1.0.2 (предварительная версия)](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.2/CSPGuardian-1.0.2.exe)
 
-Предварительное обновление · 17,8 МиБ · исправленный поиск CSP и расширенный отчёт о совместимости.
-Если версия 1.0.0 не распознаёт вашу сборку CSP 5.0.0, попробуйте 1.0.1. При повторном отказе сохраните отчёт.
+Windows x64 · 18,0 МиБ · [SHA-256](SHA256SUMS.txt)
 
-[Описание обновления 1.0.1](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.0.1) · [Все версии](https://github.com/Estereoose/CSP-Guardian-Releases/releases)
+Если стабильная версия не распознаёт CSP 5.0.0, попробуйте 1.0.2. Совместимость проверяется по ресурсам, фильтрам и штатным базам; неподтверждённая подпись CSP сама по себе больше не препятствует переводу. Поддержка всех сборок не гарантируется. При ошибке сохраните отчёт.
+
+[Описание обновления 1.0.2](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.0.2) · [Все версии](https://github.com/Estereoose/CSP-Guardian-Releases/releases)
 
 
 Поддержка подтверждена на Clip Studio Paint 5.0.0 для Windows. Пользователи других версий могут скачать русификатор, проверить совместимость и [поделиться результатом](docs/feedback.md).
@@ -31,7 +32,7 @@ Windows x64 · 17,9 МиБ · [SHA-256](SHA256SUMS.txt)
 
 1. Сохраните рисунки и закройте Clip Studio Paint и CLIP STUDIO.
 2. Запустите CSP Guardian и нажмите **«Установить русификатор»**.
-3. После завершения нажмите **«Открыть CSP»**.
+3. После завершения откройте CSP обычным способом или нажмите **«Открыть CSP»**, если кнопка доступна.
 
 В дальнейшем запускайте Clip Studio Paint обычным способом.
 

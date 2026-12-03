@@ -1,1 +1,3 @@
 d081b81f985448e675c15e56f2c19bbb8ed27e8dd83d2338707d05dcd3c40d28  CSPGuardian-1.0.exe
+f0106d7e8fd63f4c35f4b1e1c0c19ef15b98a62af784412f19e68333563ce20a  CSPGuardian-1.0.1-Diagnostics-r2.exe
+538e314b4fb0303459c8aad8e1f1b46bbd1ce2fb1d7418c57c1ce7b20e34bc74  CSPGuardian-1.0.2.exe
