@@ -2,9 +2,9 @@
 
 CSP Guardian — русификатор Clip Studio Paint для Windows, в том числе лицензионной версии.
 
-**[Скачать CSP Guardian 1.0.2 для Windows](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.2/CSPGuardian-1.0.2.exe)** (18,0 МиБ).
+**[Скачать CSP Guardian 1.0.2 для Windows](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.2/CSPGuardian-1.0.2.exe)**
 
-Рекомендуемая версия (Pre-release). [Контрольные суммы](../SHA256SUMS.txt) · [Архив версий](https://github.com/Estereoose/CSP-Guardian-Releases/releases).
+Рекомендуемая версия. [Архив версий](https://github.com/Estereoose/CSP-Guardian-Releases/releases).
 
 **Совместимость:** проверена версия 5.0.0 для Windows. Если у вас другая версия, можете попробовать проверку совместимости и [поделиться результатом](feedback.md). Установка на несовместимую сборку блокируется.
 

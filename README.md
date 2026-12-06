@@ -8,7 +8,7 @@ CSP Guardian переводит интерфейс уже установленн
 
 [![Скачать CSP Guardian 1.1 Beta](https://img.shields.io/badge/Скачать-CSP_Guardian_1.1_Beta-2563EB?style=for-the-badge)](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.1.0-beta.1/CSPGuardian-1.1-Beta.exe)
 
-Windows x64 · 21,7 МиБ · [Описание обновления](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.1.0-beta.1)
+[Описание обновления](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.1.0-beta.1)
 
 Полнота перевода зависит от версии CSP.
 
@@ -16,7 +16,7 @@ Windows x64 · 21,7 МиБ · [Описание обновления](https://gi
 
 ## [Скачать CSP Guardian 1.0.2](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.2/CSPGuardian-1.0.2.exe)
 
-Рекомендуемая версия (Pre-release) · Windows x64 · 18,0 МиБ · [SHA-256](SHA256SUMS.txt)
+Рекомендуемая версия
 
 Поддерживаемая версия: Clip Studio Paint 5.0.0.
 
