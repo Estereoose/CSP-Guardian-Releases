@@ -12,6 +12,8 @@ Windows x64 · 21,7 МиБ · [Описание обновления](https://gi
 
 Полнота перевода зависит от версии CSP.
 
+[Порядок тестирования и отправки отчёта](docs/feedback.md#порядок-тестирования-и-отправки-отчёта)
+
 ## [Скачать CSP Guardian 1.0.2](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.2/CSPGuardian-1.0.2.exe)
 
 Рекомендуемая версия (Pre-release) · Windows x64 · 18,0 МиБ · [SHA-256](SHA256SUMS.txt)
