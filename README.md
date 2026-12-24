@@ -4,15 +4,13 @@
 
 CSP Guardian переводит интерфейс уже установленной совместимой программы. Русский язык сохраняется после закрытия установщика.
 
-## CSP Guardian 1.1 Beta
+## CSP Guardian 1.1 Beta 3
 
-[![Скачать CSP Guardian 1.1 Beta](https://img.shields.io/badge/Скачать-CSP_Guardian_1.1_Beta-2563EB?style=for-the-badge)](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.1.0-beta.1/CSPGuardian-1.1-Beta.exe)
+[![Скачать CSP Guardian 1.1 Beta 3](https://img.shields.io/badge/Скачать-CSP_Guardian_1.1_Beta_3-2563EB?style=for-the-badge)](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.1.0-beta.3/CSPGuardian-1.1-Beta-3.exe)
 
-[Описание обновления](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.1.0-beta.1)
+[Что нового и как установить](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.1.0-beta.3)
 
-Полнота перевода зависит от версии CSP.
-
-[Порядок тестирования и отправки отчёта](docs/feedback.md#порядок-тестирования-и-отправки-отчёта)
+Полнота перевода зависит от версии CSP. Если меню осталось на английском, оставьте CSP открытой, нажмите в Guardian «Сохранить отчёт» и отправьте файл [в поддержку](https://t.me/CSPGuardian).
 
 ## [Скачать CSP Guardian 1.0.2](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.2/CSPGuardian-1.0.2.exe)
 
