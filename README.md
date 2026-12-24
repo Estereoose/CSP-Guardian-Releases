@@ -1,56 +1,35 @@
 # CSP Guardian
 
-Русификатор для **Clip Studio Paint на Windows**, включая лицензионную версию.
+Русификатор Clip Studio Paint для Windows x64.
 
-CSP Guardian переводит интерфейс уже установленной совместимой программы. Русский язык сохраняется после закрытия установщика.
+[![Скачать CSP Guardian 1.1 Beta 2](https://img.shields.io/badge/Скачать-CSP_Guardian_1.1_Beta_2-2563EB?style=for-the-badge)](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.1.0-beta.2/CSPGuardian-1.1-Beta-2.exe)
 
-## CSP Guardian 1.1 Beta 3
+## Что нового
 
-[![Скачать CSP Guardian 1.1 Beta 3](https://img.shields.io/badge/Скачать-CSP_Guardian_1.1_Beta_3-2563EB?style=for-the-badge)](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.1.0-beta.3/CSPGuardian-1.1-Beta-3.exe)
+- Названия режимов наложения можно оставить на английском.
+- Добавили кнопку «Копия кистей и материалов…».
+- Улучшили проверку установки и отчёты об ошибках.
 
-[Что нового и как установить](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.1.0-beta.3)
+## Как установить
 
-Полнота перевода зависит от версии CSP. Если меню осталось на английском, оставьте CSP открытой, нажмите в Guardian «Сохранить отчёт» и отправьте файл [в поддержку](https://t.me/CSPGuardian).
+1. Сохраните работу и закройте Clip Studio Paint и CLIP STUDIO.
+2. Запустите CSP Guardian и дождитесь автоматической проверки.
+3. Нажмите «Установить русификатор» или «Обновить русификатор».
 
-## [Скачать CSP Guardian 1.0.2](https://github.com/Estereoose/CSP-Guardian-Releases/releases/download/v1.0.2/CSPGuardian-1.0.2.exe)
+Если Guardian не нашёл CSP или выбрал другую версию, нажмите «Обзор…» и выберите CLIPStudioPaint.exe.
 
-Рекомендуемая версия
+Если меню осталось на английском или возникла ошибка, нажмите «Сохранить отчёт» и отправьте файл [в поддержку](https://t.me/CSPGuardian).
 
-Поддерживаемая версия: Clip Studio Paint 5.0.0.
+[Совместимость](docs/compatibility.md) · [Частые вопросы](docs/faq.md) · [Возврат английского языка](docs/recovery.md) · [Обратная связь](docs/feedback.md)
 
-Совместимость проверяется по ресурсам, фильтрам и штатным базам; неподтверждённая подпись CSP сама по себе больше не препятствует переводу. Поддержка всех сборок не гарантируется. При ошибке сохраните отчёт.
+<details>
+<summary>Прошлые версии</summary>
 
-[Описание обновления 1.0.2](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.0.2) · [Архив версий 1.0.0 и 1.0.1](https://github.com/Estereoose/CSP-Guardian-Releases/releases)
+- [1.1 Beta 1](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.1.0-beta.1)
+- [1.0.2](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.0.2) · [1.0.1](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.0.1) · [1.0.0](https://github.com/Estereoose/CSP-Guardian-Releases/releases/tag/v1.0.0)
 
-Поддержка подтверждена на Clip Studio Paint 5.0.0 для Windows. Пользователи других версий могут скачать русификатор, проверить совместимость и [поделиться результатом](docs/feedback.md).
+</details>
 
-## Возможности
+CSP Guardian — независимый проект, не связанный с CELSYS. Русификатор не изменяет активацию Clip Studio Paint.
 
-- Русский интерфейс: меню, команды, диалоговые окна и подсказки.
-- Перевод фильтров, штатных кистей, инструментов и цветовых палитр.
-- Установка, обновление и возврат английского языка в одном окне.
-- Автоматическая проверка совместимости.
-
-## Начало работы
-
-1. Сохраните рисунки и закройте Clip Studio Paint и CLIP STUDIO.
-2. Запустите CSP Guardian и нажмите **«Установить русификатор»**.
-3. После завершения откройте CSP обычным способом или нажмите **«Открыть CSP»**, если кнопка доступна.
-
-В дальнейшем запускайте Clip Studio Paint обычным способом.
-
-[Скачивание и установка](docs/download-ru.md) · [Совместимость](docs/compatibility.md) · [Удаление и восстановление](docs/recovery.md) · [Частые вопросы](docs/faq.md)
-
-[Изменения версий](CHANGELOG.md) · [Обратная связь](docs/feedback.md) · [Telegram](https://t.me/CSPGuardian)
-
-## Интерфейс установщика
-
-![Окно CSP Guardian — пример](assets/installer-preview.png)
-
-## О проекте
-
-CSP Guardian — независимый неофициальный проект, не связанный с CELSYS. Русификатор не изменяет активацию Clip Studio Paint.
-
-[Условия использования](docs/terms.md) · [Конфиденциальность](docs/privacy.md)
-
-<sub>[Лицензии сторонних компонентов](docs/third-party.md)</sub>
+[Условия использования](docs/terms.md) · [Конфиденциальность](docs/privacy.md) · [Лицензии](docs/third-party.md)
